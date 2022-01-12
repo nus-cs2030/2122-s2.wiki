@@ -5,9 +5,9 @@ Credits: Prof Henry Chia And Prof Ooi Wei Tsang
 ---
 
 WSL, or _Windows Subsystem for Linux_, is a subsystem that allows
-users to run a Unix computing environment within Windows 10. This
+users to run a Unix computing environment within Windows 10 and 11. This
 is the recommended method for having a local Unix computing
-environment for your Windows 10 machine, for the purpose of
+environment for your Windows 10/11 machine, for the purpose of
 CS1010, CS2030, CS2030S, and CS2040. 
 
 ---
@@ -23,26 +23,16 @@ WSL on your windows Machine
 dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
 ```
 
-3. As WSL Version 2 is unstable at the moment, we will default
-to the usage of WSL Version 1 using the following command: 
+3. As WSL Version 2 is now available on Windows for sometime now. Either WSL 1 or 2 should be fine. Here is the setup for WSL 2
 
 ```powershell
-wsl --set-default-version 1
+wsl --set-default-version 2
 ```
 
-4. Following which, we can using the web to invoke a request to
-download the necessary `appx` file to download the package for 
-`wsl-ubuntu` 
+4. Following which, we can install Ubuntu, unix based OS, on WSL
 
 ```powershell
-Invoke-WebRequest -Uri https://aka.ms/wsl-ubuntu-1804 -OutFile C:\Ubuntu.appx -UseBasicParsing
-```
-
-5. Once the installation is complete, run the following command
-to install this package 
-
-```powershell
-Add-AppxPackage C:\Ubuntu.appx
+wsl install -d Ubuntu
 ```
 
 ## Launching WSL
