@@ -37,7 +37,7 @@ wsl install -d Ubuntu
 
 ## Launching WSL
 
-To launch WSL, you can hit <kbd>⊞ Win</kbd> + <kbd>R</kbd> and type in `Ubuntu` followed by <kbd>enter</kbd>. This should bring up the Unix command-line interface for you to interact with the Unix computing environment.
+To launch WSL, you can hit <kbd>⊞ Win</kbd> + <kbd>R</kbd> and type in `wsl` or `bash` followed by <kbd>enter</kbd>. This should bring up the Unix command-line interface for you to interact with the Unix computing environment.
 
 ## Getting ready to install tools
 
@@ -58,7 +58,7 @@ What it does:
 
 ## Accessing your files 
 
-In your current directory, do run the command `explorer.exe .` to open your current directory using windows explorer!
+Note that this unix command-line interface operates on a separate filesystem as your Windows filesystem. Your home directory should be in `/home/<username>/` instead of `C:\Users\<username>\`. In your unix home directory, do run the command `explorer.exe .` to open your current directory using windows explorer!
 
 ## JShell Related Issues 
 
