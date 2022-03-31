@@ -4,10 +4,10 @@ https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html
 
 To deal with missing or null values by abstracting null checks
 
-### Creating Optional objects:
+### Creating Optional objects
 * `of()`, `empty()` → use `ofNullable()`
 
-### Useful Methods:
+### Useful Methods
 * `ifPresent() `
 * `orElse()`, `orElseGet()`
 * `map()`, `flatMap()`
