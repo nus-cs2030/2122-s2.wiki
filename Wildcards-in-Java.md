@@ -22,9 +22,9 @@ Doing this will allow you to add any subtype of Number into list.
 
 We use the Lower Bounded wildcards to widen the use of the type of variable. For example, if we want to add the list of integers in our method we can use the List<Integer>, but using this we will be bound to use only the list of integers.
 
-So here, we can also use the List<Number> and List<Object> to store the list of integers. So we use the Lower Bounded wildcard to achieve this. 
+So here, we can also use the ImList<Number> and ImList<Object> to store the list of integers. So we use the Lower Bounded wildcard to achieve this. 
 
-`ImList<? super extends Number> list = new ImList<>()`
+`ImList<? super Number> list = new ImList<>()`
 
 
 
