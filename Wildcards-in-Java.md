@@ -24,7 +24,7 @@ We use the Lower Bounded wildcards to widen the use of the type of variable. For
 
 So here, we can also use the List<Number> and List<Object> to store the list of integers. So we use the Lower Bounded wildcard to achieve this. 
 
-'ImList<? super extends Number> list = new ImList<>()'
+`ImList<? super extends Number> list = new ImList<>()`
 
 
 
